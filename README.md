@@ -1,5 +1,7 @@
 # 📈 FinTel — Stock Forecasting Application
 
+[![CI](https://github.com/RushitaBhatt/FinTel/actions/workflows/ci.yml/badge.svg)](https://github.com/RushitaBhatt/FinTel/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 FinTel is a Java-based stock forecasting application for Indian equities. It allows users to search for stocks, explore historical market prices, and view short-term price predictions generated using Linear Regression.
 
 ## ✨ Features
@@ -20,6 +22,16 @@ FinTel is a Java-based stock forecasting application for Indian equities. It all
 - **Data Source:** Yahoo Finance
 - **News:** Google News
 - **Model:** Linear Regression
+
+## 📸 Screenshots
+
+| Dashboard | Stock Search |
+|---|---|
+| ![Dashboard](screenshots/fintel-dashboard.png) | ![Stock search](screenshots/stock-search.png) |
+
+| Prediction | Analysis |
+|---|---|
+| ![Prediction](screenshots/stock-prediction.png) | ![Analysis](screenshots/stock-analysis.png) |
 
 ## ⚙️ Getting Started
 
@@ -108,6 +120,10 @@ FinTel/
 ## 🤝 Contributing
 
 Contributions and suggestions are welcome. Fork the repository, create a feature branch, and submit a pull request.
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
