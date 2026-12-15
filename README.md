@@ -89,21 +89,6 @@ FinTel/
 └── README.md
 ```
 
-## 📸 Screenshots
-
-Add screenshots of the actual running application here.
-
-Suggested screenshots:
-
-- `screenshots/dashboard.png` — Main dashboard
-- `screenshots/forecast.png` — Stock prediction chart
-- `screenshots/search.png` — Stock search functionality
-
-Example:
-
-```markdown
-![FinTel Dashboard](screenshots/dashboard.png)
-```
 
 ## ⚠️ Limitations
 
