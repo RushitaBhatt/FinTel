@@ -1,62 +1,133 @@
-# FinTel
+# 📈 FinTel — Stock Forecasting Application
 
-Java stock forecast app for Indian equities that:
+FinTel is a Java-based stock forecasting application for Indian equities. It allows users to search for stocks, explore historical market prices, and view short-term price predictions generated using Linear Regression.
 
-- Accepts an Indian stock name or NSE/BSE symbol
-- Resolves company names to Yahoo Finance Indian tickers
-- Fetches 1 month of historical prices from Yahoo Finance
-- Trains a Linear Regression model
-- Returns historical prices plus the next 5 predicted business-day prices as JSON
-- Adds a FinTel-branded frontend dashboard at the root URL
-- Shows a rationale block explaining the model direction
-- Pulls recent Google News headlines to support the forecast narrative
-- Links out to the matched exchange/news view for deeper research
+## ✨ Features
 
-## Project structure
+- **Stock Search:** Search for Indian companies using company names or stock symbols.
+- **Ticker Resolution:** Resolves company names to Yahoo Finance-compatible Indian stock tickers.
+- **Historical Market Data:** Fetches approximately one month of historical stock prices.
+- **Price Forecasting:** Uses a Linear Regression model to generate predictions for the next five business days.
+- **Interactive Dashboard:** Displays historical and predicted stock prices through a web interface.
+- **Forecast Explanation:** Provides a rationale section describing the model's prediction direction.
+- **News Integration:** Retrieves recent Google News headlines related to the selected company.
 
-- `src/FinTelServer.java` contains the HTTP server, Yahoo Finance fetch logic, linear regression model, API, and static file serving
-- `public/index.html` contains the dashboard markup
-- `public/styles.css` contains the visual design
-- `public/app.js` loads forecast data and renders the chart, rationale, links, and news
+## 🛠️ Tech Stack
 
-## Run
+- **Language:** Java
+- **Frontend:** HTML, CSS, JavaScript
+- **Server:** Java HTTP Server
+- **Data Source:** Yahoo Finance
+- **News:** Google News
+- **Model:** Linear Regression
 
-```powershell
-javac -d out src\FinTelServer.java
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Java Development Kit (JDK) installed
+- Internet connection
+
+Check your Java installation:
+
+```bash
+java -version
+javac -version
+```
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/RushitaBhatt/FinTel.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd FinTel
+```
+
+3. Compile the Java application:
+
+```bash
+javac -d out src/FinTelServer.java
+```
+
+4. Start the server:
+
+```bash
 java -cp out FinTelServer
 ```
 
-The server starts on `http://localhost:8080`.
+5. Open your browser:
 
-Open `http://localhost:8080` to use the frontend dashboard.
-
-## API
-
-`GET /predict?ticker=Reliance`
-
-`GET /search?query=HDFC`
-
-## Example response
-
-```json
-{
-  "ticker": "RELIANCE.NS",
-  "company_name": "RELIANCE INDUSTRIES LTD",
-  "exchange": "NSE",
-  "currency": "INR",
-  "model": "LinearRegression",
-  "historical_prices": [
-    {
-      "date": "2026-03-09",
-      "close": 1424.0
-    }
-  ],
-  "predicted_prices": [
-    {
-      "date": "2026-04-07",
-      "predicted_close": 1350.73
-    }
-  ],
-  "generated_at": "2026-04-06T17:35:00Z"
-}
+```text
+http://localhost:8080
 ```
+
+## 🔌 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/search?query=HDFC` | Search for a stock |
+| GET | `/predict?ticker=Reliance` | Retrieve historical data and price predictions |
+
+## 📂 Project Structure
+
+```text
+FinTel/
+├── src/
+│   └── FinTelServer.java
+├── public/
+│   ├── index.html
+│   ├── styles.css
+│   └── app.js
+├── out/
+├── Dockerfile
+└── README.md
+```
+
+## 📸 Screenshots
+
+Add screenshots of the actual running application here.
+
+Suggested screenshots:
+
+- `screenshots/dashboard.png` — Main dashboard
+- `screenshots/forecast.png` — Stock prediction chart
+- `screenshots/search.png` — Stock search functionality
+
+Example:
+
+```markdown
+![FinTel Dashboard](screenshots/dashboard.png)
+```
+
+## ⚠️ Limitations
+
+- Predictions are generated using Linear Regression and historical price data.
+- Short-term predictions cannot account for every market event or external factor.
+- Forecasts are estimates, not guaranteed future prices.
+- The application is intended for educational and informational purposes, not financial decision-making.
+
+## 🔮 Future Improvements
+
+- Add more forecasting algorithms.
+- Compare prediction accuracy across different models.
+- Introduce user watchlists and saved stocks.
+- Add more financial indicators.
+- Improve historical data visualization.
+
+## 🤝 Contributing
+
+Contributions and suggestions are welcome. Fork the repository, create a feature branch, and submit a pull request.
+
+## 📄 License
+
+No license is currently specified. Add a license file if you intend to make the project available for reuse under defined terms.
+
+---
+
+**Developed by [Rushita Bhatt](https://github.com/RushitaBhatt)**
