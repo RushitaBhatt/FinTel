@@ -109,10 +109,6 @@ FinTel/
 
 Contributions and suggestions are welcome. Fork the repository, create a feature branch, and submit a pull request.
 
-## 📄 License
-
-No license is currently specified. Add a license file if you intend to make the project available for reuse under defined terms.
-
 ---
 
 **Developed by [Rushita Bhatt](https://github.com/RushitaBhatt)**
