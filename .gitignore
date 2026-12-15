@@ -1,0 +1,17 @@
+# Build output
+out/
+*.class
+
+# Logs
+*.log
+*.err
+
+# Environment and secrets
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.lnk
+.idea/
+.vscode/
